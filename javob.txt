@@ -1,0 +1,9 @@
+1. Ilova va saqlanadigan ma'lumot
+Onlayn kitob do'koni ilovasida foydalanuvchilar profillari, kitoblar katalogi va foydalanuvchilar qoldirgan sharhlar (hamda buyurtma/o'qish tarixi) saqlanadi.
+
+2. 3 ta jadval va ustunlari
+users(id, username, email) · books(id, title, price) · reviews(id, user_id, book_id, rating, comment)
+
+3. Bog'lanishlar (vilka ⌁ -> rozetka ◎)
+- reviews jadvalidagi user_id ustuni (vilka ⌁) users jadvalidagi id ustuniga (rozetka ◎) ulanadi — bitta foydalanuvchi ko'plab sharh yozishi mumkin.
+- reviews jadvalidagi book_id ustuni (vilka ⌁) books jadvalidagi id ustuniga (rozetka ◎) ulanadi — bitta kitobga ko'plab sharh yozilishi mumkin.
